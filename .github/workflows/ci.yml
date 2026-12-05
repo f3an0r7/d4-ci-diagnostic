@@ -1,7 +1,11 @@
 name: ci
+
 on: [push, pull_request]
-job:
+
+jobs:
   install:
+    runs-on: ubuntu-latest
+    
     steps:
     - name: checkout repo
       uses: actions/checkout@v7
